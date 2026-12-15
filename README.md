@@ -34,7 +34,7 @@ A sequence of practice files covering the OOP learning track, from Part 1 throug
 
 ## Original Repositories
 
-The original repositories are kept unchanged. This repository contains copies for easier browsing.
+The original exercise code remains available in its source repositories. This repository serves as the collection hub; its previous root README was preserved at `archive/original-root-readme.md`.
 
 | Topic / Part | Original repository |
 |---|---|
